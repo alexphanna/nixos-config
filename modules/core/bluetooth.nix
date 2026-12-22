@@ -1,3 +1,4 @@
+{ pkgs, ... }:
 {
   hardware.bluetooth = {
     enable = true;
@@ -9,6 +10,7 @@
         JustWorksRepairing = "always";
       };
     };
+    package = pkgs.unstable.bluez;
   };
 
   # not needed with kde

@@ -15,6 +15,7 @@
         # "https://accounts.google.com"
         "https://www.youtube.com"
         "https://www.github.com"
+        "https://chat.deepseek.com"
 
         # school
         "https://psu.edu"

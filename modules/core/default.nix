@@ -13,6 +13,7 @@
     ./bluetooth.nix
     ./boot.nix
     ./display-manager.nix
+    # ./eac.nix
     ./fonts.nix
     ./home-manager.nix
     ./iphone.nix

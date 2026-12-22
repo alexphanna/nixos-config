@@ -53,15 +53,15 @@
             ""
           ];
           format-muted = "";
-          max-volume = 200.0;
-          scroll-step = 5;
+          on-scroll-up = "wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SINK@ 5%+";
+          on-scroll-down = "wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SINK@ 5%-";
           tooltip = false;
         };
         "wireplumber#volume" = {
           format = "{volume}%";
           on-click = "pavucontrol";
-          max-volume = 200.0;
-          scroll-step = 5;
+          on-scroll-up = "wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SINK@ 5%+";
+          on-scroll-down = "wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SINK@ 5%-";
           tooltip = false;
         };
 

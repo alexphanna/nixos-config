@@ -13,7 +13,6 @@
     ./dev/default.nix
 
     ./games/emulation.nix
-    ./games/lutris.nix
     ./games/mangohud.nix
     ./games/minecraft.nix
   

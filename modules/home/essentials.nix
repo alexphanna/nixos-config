@@ -5,11 +5,17 @@
     libresprite
     galculator
     unstable.tux-manager # task manager
-    proton-vpn
+    unstable.proton-vpn
     mcomix
     unstable.discord
 
     google-chrome
     easyeffects
+
+    chiaki-ng
+    unstable.epic-games-launcher
+    heroic
+    ppsspp
+    pcsx2
   ];
 }

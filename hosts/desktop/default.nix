@@ -3,7 +3,7 @@
     ./hardware-configuration.nix
     ./selfhosted/ai.nix
     ./selfhosted/audiobookshelf.nix
-    ./selfhosted/databases.nix
+    # ./selfhosted/databases.nix
     ./selfhosted/freshrss.nix
     ./selfhosted/home-assistant.nix
     ./selfhosted/invidious.nix
@@ -16,7 +16,8 @@
     ./gamescope-session.nix
     ./nvidia.nix
     ./rgb.nix
-    ./virtualization.nix
+    # commented to prevent long qemu rebuilds on every nixos-rebuild
+    # ./virtualization.nix 
     ./wake-on-lan.nix
     ./../../modules/core
   ];

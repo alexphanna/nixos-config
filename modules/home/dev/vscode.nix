@@ -34,6 +34,8 @@
         "telemetry.feedback.enabled" = false;
         "telemetry.telemetryLevel" = "off";
         "extensions.ignoreRecommendations" = true;
+        "diffEditor.renderSideBySide" = false;
+        "workbench.experimental.modernUI" = false;
       };
     };
   };
